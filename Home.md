@@ -23,7 +23,7 @@ Pax Projects are OSGi specific projects in the OPS4J community.
 | Pax Swissbox | -   | -  | ACTIVE |
 | Pax Tinybundles | -   | -  | ACTIVE |
 | Pax Wicket | -   | -  |
-| Pax Runner | -   | RETIRED |
+| Pax Runner | -   | - | RETIRED |
 | Pax Remote | -   | -  |
 | Pax Useradmin | -   | -  |
 | Pax Construct | -   | -  |
