@@ -16,9 +16,9 @@ Pax Projects are OSGi specific projects in the OPS4J community.
 | Pax Exam | -   | -  | ACTIVE |
 | Pax Logging | -   | -  | ACTIVE |
 | Pax Keycloak | -   | -  | - |
-| Pax Tipi | -   | -  | - |
+| Pax Tipi | -   | -  | ACTIVE |
 | Pax Warp | -   | -  | - |
-| Pax CDI | -   | -  | - |
+| Pax CDI | -   | -  | ACTIVE |
 | Pax URL | -   | -  | ACTIVE |
 | Pax Swissbox | -   | -  | ACTIVE |
 | Pax Tinybundles | -   | -  | ACTIVE |
@@ -31,7 +31,7 @@ Pax Projects are OSGi specific projects in the OPS4J community.
 | Pax Carrot | -   | -  |
 | Pax Scanner | -   | -  |
 | Pax Clapper | -   | -  |
-| Pax Vaadin | -   | -  |
+| Pax Vaadin | -   | RETIRED  |
 | Pax Confman | -   | -  |
 | Pax JMX | -   | -  | - |
 | Pax Monitoradmin | -   | -  | - |
