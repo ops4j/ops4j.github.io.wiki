@@ -8,7 +8,7 @@ Pax Projects are OSGi specific projects in the OPS4J community.
 
 | Name  | Last Release  |  CI Pipeline  | Project Status
 |-------|---------------|---------------|---------------|
-| Pax Web | -   | -  | ACTIVE | 
+| Pax Web | -   | ![Java CI](https://github.com/ops4j/org.ops4j.pax.web/workflows/Java%20CI/badge.svg)  | ACTIVE | 
 | Pax TransX | -   | -  | - |
 | Pax JMS | -   | -  | - |
 | Pax JDBC | -   | -  | ACTIVE |
