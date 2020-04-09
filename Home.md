@@ -8,22 +8,22 @@ Pax Projects are OSGi specific projects in the OPS4J community.
 
 | Name  | Last Release  |  CI Pipeline  | Project Status
 |-------|---------------|---------------|---------------|
-| Pax Web | -   | -  | - | 
+| Pax Web | -   | -  | ACTIVE | 
 | Pax TransX | -   | -  | - |
 | Pax JMS | -   | -  | - |
-| Pax JDBC | -   | -  | - |
+| Pax JDBC | -   | -  | ACTIVE |
 | Pax JPA | -   | -  | - |
-| Pax Exam | -   | -  | - |
-| Pax Logging | -   | -  | - |
+| Pax Exam | -   | -  | ACTIVE |
+| Pax Logging | -   | -  | ACTIVE |
 | Pax Keycloak | -   | -  | - |
 | Pax Tipi | -   | -  | - |
 | Pax Warp | -   | -  | - |
 | Pax CDI | -   | -  | - |
-| Pax URL | -   | -  | - |
-| Pax Swissbox | -   | -  | - |
-| Pax Tinybundles | -   | -  | - |
+| Pax URL | -   | -  | ACTIVE |
+| Pax Swissbox | -   | -  | ACTIVE |
+| Pax Tinybundles | -   | -  | ACTIVE |
 | Pax Wicket | -   | -  |
-| Pax Runner | -   | -  |
+| Pax Runner | -   | RETIRED |
 | Pax Remote | -   | -  |
 | Pax Useradmin | -   | -  |
 | Pax Construct | -   | -  |
@@ -33,9 +33,9 @@ Pax Projects are OSGi specific projects in the OPS4J community.
 | Pax Clapper | -   | -  |
 | Pax Vaadin | -   | -  |
 | Pax Confman | -   | -  |
-| Pax JMX | -   | -  |
-| Pax Monitoradmin | -   | -  |
-| Pax Master | -   | -  |
+| Pax JMX | -   | -  | - |
+| Pax Monitoradmin | -   | -  | - |
+| Pax Master | -   | -  | ACTIVE |
 
 ## Non Pax Projects
 | Name  | Last Release  |  CI Pipeline  |
